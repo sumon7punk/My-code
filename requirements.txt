@@ -1,0 +1,11 @@
+Python 3.11.0
+"ecdsa" or "secp256k1" for elliptic curve operations
+
+"hashlib", "base58", and "multiprocessing" for performance and encoding
+
+Optional: future Cython or Rust bindings if needed
+
+
+ecdsa
+base58
+bitcoinaddress
